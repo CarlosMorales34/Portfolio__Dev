@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Morales · Full Stack Developer</title>
+<meta name="description" content="Full Stack Developer en Zapopan: web, móvil e infraestructura.">
+<script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap nav__inner">
+<a class="nav__brand" href="#top">Carlos Morales</a>
+<nav>
+<a href="#sobre-mi"><span data-en="About">Sobre mí</span></a>
+<a href="#proyectos"><span data-en="Work">Proyectos</span></a>
+<a href="#experiencia"><span data-en="Experience">Experiencia</span></a>
+<a href="#habilidades"><span data-en="Skills">Habilidades</span></a>
+<a href="#contacto"><span data-en="Contact">Contacto</span></a>
+<button type="button" id="lang" aria-label="Cambiar idioma / Switch language">EN</button>
+<button type="button" id="theme" aria-label="Cambiar tema / Toggle theme">◐</button>
+</nav></div></header>
+<main id="top" class="wrap">
+<section class="hero">
+<div>
+<p class="eyebrow">Full Stack Developer · Web &amp; Mobile · Zapopan, MX</p>
+<h1 data-en="I build, ship and run complete products.">Construyo, despliego y mantengo productos completos.</h1>
+<p class="lead" data-en="I am currently the sole developer of the RAG platform: API, admin, web and app. I also build websites for businesses.">Hoy soy el único desarrollador de la plataforma de RAG: API, administración, web y app. También creo sitios para negocios.</p>
+<div class="actions">
+<a class="btn btn--primary" href="https://wa.me/523333720692" target="_blank" rel="noopener"><span data-en="Get a quote">Cotizar un proyecto</span></a>
+<a class="btn" id="cv" href="../static/documents/CarlosMoralesCVEs.pdf" target="_blank"><span data-en="Download résumé">Descargar CV</span></a>
+</div></div>
+<img class="hero__photo" src="img/photo.jpg" alt="Carlos Morales">
+</section>
+
+<section id="sobre-mi">
+<h2 data-en="About me">Sobre mí</h2>
+<p class="lead" data-en="I am a full stack developer based in Zapopan. I take care of the whole product: from the database and API to the interface and deployment.">Soy desarrollador full stack en Zapopan. Me encargo del producto completo: desde la base de datos y la API hasta la interfaz y el despliegue.</p>
+<p class="lead" data-en="Before programming I studied Psychology at UdG (2020–2021), and it shows in how I work: I listen first, understand how people work, and then build tools that make their day easier.">Antes de programar estudié Psicología en la UdG (2020–2021), y eso se nota en cómo trabajo: escucho primero, entiendo cómo trabaja la gente y después construyo herramientas que le faciliten el día.</p>
+<p class="lead" data-en="Languages: native Spanish and B1 English.">Idiomas: español nativo e inglés B1.</p>
+</section>
+
+<section id="proyectos">
+<h2 data-en="Product">Producto</h2>
+<div class="case">
+<h3>RAG</h3>
+<p class="lead" data-en="A central API feeding the admin panel, seller web and app, with a marketplace in development.">API central que alimenta el panel, la web de vendedores y la app, con un marketplace en desarrollo.</p>
+<ul><li data-en="Migrated the monoliths to a service API using Clean Architecture, noticeably improving load times.">Migré los monolitos a una API de servicios con Clean Architecture, mejorando notablemente los tiempos de carga.</li><li data-en="Built internal tools that replaced manual work, such as status changes made directly in a separate database.">Construí herramientas internas que reemplazaron tareas manuales, como los cambios de estado hechos directamente en otra base de datos.</li><li data-en="I run the infrastructure and deployments.">Administro la infraestructura y los despliegues.</li><li data-en="I work closely with design, take part in technical interviews and led a junior developer for 6 months.">Trabajo a la par con diseño, participo en entrevistas técnicas y tuve a cargo un desarrollador junior por 6 meses.</li></ul>
+<ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li><li>Next.js</li><li>Flutter</li></ul>
+</div>
+<div class="grid"><article class="card"><div class="card__media"><img src="img/admin.jpg" alt="RAG Admin" loading="lazy"></div><div class="card__body"><h3>RAG Admin</h3><p data-en="Admin panel with the tools the operations team works in.">Panel de administración con las herramientas del equipo de operación.</p><ul class="tags"><li>Next.js</li><li>TypeScript</li></ul><a class="card__link" href="https://admin.rag.mx/" target="_blank" rel="noopener"><span data-en="Visit site">Ver sitio</span> ↗</a></div></article><article class="card"><div class="card__media"><img src="img/vende.jpg" alt="Vende RAG" loading="lazy"></div><div class="card__body"><h3>Vende RAG</h3><p data-en="Web portal for sellers.">Portal web para vendedores.</p><ul class="tags"><li>Next.js</li><li>React</li><li>Tailwind</li></ul><a class="card__link" href="https://vende.rag.mx/welcome" target="_blank" rel="noopener"><span data-en="Visit site">Ver sitio</span> ↗</a></div></article><article class="card"><div class="card__media"><img src="img/app.jpg" alt="RAG para iOS" loading="lazy"></div><div class="card__body"><h3>RAG para iOS</h3><p data-en="Mobile app published on the App Store.">Aplicación móvil publicada en App Store.</p><ul class="tags"><li>Flutter</li></ul><a class="card__link" href="https://apps.apple.com/mx/app/rag/id6770817062" target="_blank" rel="noopener"><span data-en="View on App Store">Ver en App Store</span> ↗</a></div></article></div>
+<h2 data-en="Client websites">Sitios para clientes</h2>
+<div class="grid"><article class="card"><div class="card__media"><img src="img/jasoeh.jpg" alt="Jasoeh" loading="lazy"></div><div class="card__body"><h3>Jasoeh</h3><p data-en="Gardening and tree pruning business in Guadalajara.">Jardinería y poda de árboles en Guadalajara.</p><ul class="tags"><li>Astro</li></ul><a class="card__link" href="https://jasoeh.com/" target="_blank" rel="noopener"><span data-en="Visit site">Ver sitio</span> ↗</a></div></article><article class="card"><div class="card__media"><img src="img/vitalist.jpg" alt="Vitalist" loading="lazy"></div><div class="card__body"><h3>Vitalist</h3><p data-en="Personal self-tracking metrics app.">App personal de auto-seguimiento de métricas.</p><ul class="tags"><li>Web</li></ul><a class="card__link" href="https://vitalist.com.mx/" target="_blank" rel="noopener"><span data-en="Visit site">Ver sitio</span> ↗</a></div></article><article class="card"><div class="card__media"><img src="img/dmarlo.jpg" alt="D'Marlo Ambulancias" loading="lazy"></div><div class="card__body"><h3>D'Marlo Ambulancias</h3><p data-en="24/7 emergency and medical transport service.">Urgencias 24 horas y traslados médicos.</p><ul class="tags"><li>Web</li></ul><a class="card__link" href="https://dmarlo.com.mx/" target="_blank" rel="noopener"><span data-en="Visit site">Ver sitio</span> ↗</a></div></article><article class="card"><div class="card__media"><div class="card__placeholder" aria-hidden="true">Aa</div></div><div class="card__body"><h3>Sitio web accesible</h3><p data-en="Website for a visually impaired professional, designed accessibility first. Ran for one year.">Sitio para un profesional con discapacidad visual, diseñado priorizando accesibilidad. Operó durante un año.</p><ul class="tags"><li>PHP</li><li>MVC</li><li>MySQL</li></ul></div></article></div>
+<blockquote><p data-en="“I am very satisfied with your excellent work designing the facial recognition and data matching application. The accuracy, efficiency and speed shown in the project exceeded my expectations.”">“Estoy muy satisfecha con tu excelente trabajo en el diseño de la aplicación de reconocimiento facial y emparejamiento de datos. La precisión, eficiencia y rapidez demostradas en el proyecto superaron mis expectativas.”</p><cite>Maria Camacho · USI</cite></blockquote>
+<blockquote><p data-en="Working with Carlos was an excellent experience. From the start he understood what I wanted to convey with my page and turned it into a functional, clean and professional design. He was always available to clear up doubts, make adjustments and suggest improvements. I read very good comments about his work before hiring him and now I can confirm it: he is committed, responsible and has a great sense of aesthetics. I fully recommend him.">“Trabajar con Carlos fue una experiencia excelente. Desde el primer momento entendió lo que quería transmitir con mi página y logró traducirlo en un diseño funcional, limpio y profesional. Siempre estuvo disponible para aclarar dudas, hacer ajustes y proponer mejoras. Leí muy buenas comentarios sobre su trabajo antes de contratarlo y ahora puedo confirmarlo: es una persona comprometida, resposable y con gran sentido estético. Lo recomiendo totalmente.”</p><cite>Edson Tapia · Psicólogo</cite></blockquote>
+</section>
+
+<section id="experiencia">
+<h2 data-en="Experience">Experiencia</h2>
+<ol class="timeline"><li><time data-en="Nov 2024 – Present">Nov 2024 – Hoy</time><div><h3>Full Stack Developer · RAG</h3><p data-en="Sole developer in charge of the platform.">Único desarrollador a cargo de la plataforma.</p></div></li><li><time data-en="2025">2025</time><div><h3>Desarrollo web · Cliente independiente</h3><p data-en="Accessible website for a visually impaired professional.">Sitio accesible para un profesional con discapacidad visual.</p></div></li><li><time data-en="Apr – Aug 2024">Abr – Ago 2024</time><div><h3>Desarrollador web · Epack Envíos</h3><p data-en="Team maintenance and improvements, including a dynamic blog.">Mantenimiento y mejoras en equipo, incluido un blog dinámico.</p></div></li><li><time data-en="Jan 2023 – Apr 2024">Ene 2023 – Abr 2024</time><div><h3>Desarrollador freelance</h3><p data-en="PHP and MySQL CRUD system, TextDetector (Flask) and FaceCrop (face detection).">Sistema CRUD en PHP y MySQL, TextDetector (Flask) y FaceCrop (detección de rostros).</p></div></li></ol>
+<h2 id="habilidades" data-en="Skills">Habilidades</h2>
+<div class="skills"><div><h3>Front-end</h3><ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>HTML</li><li>CSS</li></ul></div><div><h3>Mobile</h3><ul class="tags"><li>Flutter</li></ul></div><div><h3>Back-end</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li><li>REST APIs</li></ul></div><div><h3>Infraestructura</h3><ul class="tags"><li>VPS</li><li>Hostinger</li><li>Git</li><li>Despliegue continuo</li></ul></div><div><h3>Integraciones</h3><ul class="tags"><li>AWS SDK / R2</li><li>Firebase</li><li>Google Maps</li><li>APIs de IA</li></ul></div><div><h3>Calidad</h3><ul class="tags"><li>Clean Architecture</li><li>Jest</li><li>Vitest</li></ul></div></div>
+<h2 data-en="Education">Formación</h2>
+<ul class="plain"><li>IBM Full Stack Development · Coursera</li><li><a href="https://www.coursera.org/account/accomplishments/professional-cert/ZGP5E6HMA7HJ" target="_blank" rel="noopener">IBM Front End Developer · Coursera (2023)</a></li><li>Diseño para programadores · Platzi (2023)</li></ul>
+</section>
+
+<section id="contacto" class="contact">
+<h2 data-en="Shall we work together?">¿Trabajamos juntos?</h2>
+<p class="lead" data-en="Open to job opportunities and freelance projects.">Disponible para oportunidades laborales y proyectos freelance.</p>
+<div class="actions">
+<a class="btn btn--primary" href="https://wa.me/523333720692" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="mailto:devforimpr26sam@gmail.com">Email</a>
+<a class="btn" href="https://www.linkedin.com/in/carlos-morales1134/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/CarlosMorales34" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+</main>
+<footer class="wrap">© 2027 Carlos Morales</footer>
+<script src="app.js"></script>
+</body>
+</html>
