@@ -14,7 +14,9 @@ function setLanguage(lang) {
   });
   root.lang = lang;
   document.getElementById('lang').textContent = lang === 'en' ? 'ES' : 'EN';
-  document.getElementById('cv').href = `static/documents/CarlosMoralesCV${lang === 'en' ? 'En' : 'Es'}.pdf`;
+  document.querySelectorAll('.cv').forEach((link) => {
+    link.href = `static/documents/CarlosMoralesCV${lang === 'en' ? 'En' : 'Es'}.pdf`;
+  });
   localStorage.lang = lang;
 }
 
